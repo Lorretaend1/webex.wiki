@@ -22,7 +22,7 @@ When choosing a web design company for your business, it's important to consider
 
 Portfolio: Look at the company's portfolio to see examples of their previous work and get a sense of their design style and capabilities.
 
-Experience: Choose a company with a track record of success and experience working with businesses similar to yours. A new trend of[hvac web design](https://www.webdesignds.com/industries/hvac-web-design-agency/)companies is emerging due to customers valuing experience. 
+Experience: Choose a company with a track record of success and experience working with businesses similar to yours. A new trend of [hvac web design](https://www.webdesignds.com/industries/hvac-web-design-agency/) companies is emerging due to customers valuing experience. 
 
 Services: Make sure the company offers the services you need, whether it's website design, SEO, or e-commerce solutions.
 
